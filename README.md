@@ -40,7 +40,7 @@ Then, follow the [MiniGPT4-Getting Started](https://github.com/haotian-liu/LLaVA
 
 Refer to [Training of MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4/blob/main/MiniGPT4_Train.md) for training instructions. Since this MIA targets the **Visual Instruction Tuning** stage (Second fine-tuning stage), you can skip the pre-training stage and directly download the checkpoint [MiniGPT-4 (13B)](https://drive.google.com/file/d/1u9FRRBB3VovP1HxCAlpD9Lw4t4P6-Yq8/view?usp=share_link)  or [MiniGPT-4 (7B)](https://drive.google.com/file/d/1HihQtCEXUyBM1i9DQbaK934wW3TZi-h5/view?usp=share_link). Afterward, follow the Second fine-tuning stage instructions to prepare data and train the model, remembering to keep a portion of the data as non-member data.
 
-Since the amount of training data for MiniGPT-4's second fine-tuning stage is relatively small, we generated an additional 5,000 data points following the method outlined in the corresponding paper (MiniGPT-4/dataset/cc_sbu_align_supplement). For the shadow model attack, these generated data points can first be mixed with the original data, and then randomly split into shadow/target as well as member/non-member data.
+
 
 ## Conversation Generation
 
